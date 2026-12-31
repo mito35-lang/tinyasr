@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TinyASR WhatsApp</string>
+    <string name="transcribe">РАСШИФРОВАТЬ</string>
+    <string name="copy">Копировать</string>
+    <string name="share">Поделиться</string>
+    <string name="history">История</string>
+    <string name="select_language">Язык распознавания</string>
+    <string name="lang_ru">Русский / English / Українська</string>
+    <string name="lang_he">Иврит (עברית)</string>
+    <string name="lang_auto">Авто (tinylid)</string>
+    <string name="result_hint">Результат распознавания появится здесь</string>
+    <string name="downloading_model">Скачивание модели…</string>
+    <string name="model_ready">Модель готова</string>
+    <string name="error_no_audio">Нет аудиофайла</string>
+    <string name="error_native">Ошибка движка TinyASR</string>
+    <string name="error_decode">Не удалось декодировать аудио</string>
+    <string name="copied">Текст скопирован</string>
+    <string name="share_text">Поделиться текстом</string>
+    <string name="clear_history">Очистить историю</string>
+    <string name="no_history">История пуста</string>
+    <string name="processing">Распознавание…</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.TinyASRWhatsApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#0088CC</item>
+        <item name="colorPrimaryVariant">#006699</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorSecondary">#26A69A</item>
+        <item name="android:statusBarColor">#006699</item>
+    </style>
+</resources>
